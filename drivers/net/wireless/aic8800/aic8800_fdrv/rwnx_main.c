@@ -2518,17 +2518,21 @@ rwnx_nmi_start_xmit(struct sk_buff *skb, struct net_device *ndev)
 	return 0;
 }
 
+#if LINUX_VERSION_CODE < KERNEL_VERSION(7, 4, 0)
 static int
 rwnx_nmi_if_dummy_do_ioctl(struct net_device *ndev, struct ifreq *ifr, int cmd)
 {
 	printk("(%s) NMI aware iface (%s) do_ioctl cmd %d \n", __func__, ndev->name, cmd);
 	return 0;
 }
+#endif
 
 static const struct net_device_ops rwnx_netdev_nmi_ops = {
 	.ndo_open       = rwnx_nmi_if_dummy_open,
 	.ndo_stop       = rwnx_nmi_if_dummy_close,
+#if LINUX_VERSION_CODE < KERNEL_VERSION(7, 4, 0)
 	.ndo_do_ioctl   = rwnx_nmi_if_dummy_do_ioctl,
+#endif
 	.ndo_start_xmit = rwnx_nmi_start_xmit,
 };
 
@@ -3285,9 +3289,16 @@ static int rwnx_cfg80211_add_key(struct wiphy *wiphy,
 #if (((LINUX_VERSION_CODE >= KERNEL_VERSION(5, 15, 41)) && defined(KERNEL_AOSP)) || (LINUX_VERSION_CODE >= KERNEL_VERSION(5, 20, 0)))
 								 int link_id,
 #endif
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 4, 0)
+								 u8 key_index, enum nl80211_key_type key_type, const u8 *mac_addr,
+#else
 								 u8 key_index, bool pairwise, const u8 *mac_addr,
+#endif
 								 struct key_params *params)
 {
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 4, 0)
+	bool pairwise = (key_type == NL80211_KEYTYPE_PAIRWISE);
+#endif
 #if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 18, 21)
 	struct net_device *netdev = wdev->netdev;
 #endif
@@ -3388,7 +3399,11 @@ static int rwnx_cfg80211_get_key(struct wiphy *wiphy,
 #if (((LINUX_VERSION_CODE >= KERNEL_VERSION(5, 15, 41)) && defined(KERNEL_AOSP)) || (LINUX_VERSION_CODE >= KERNEL_VERSION(5, 20, 0)))
 								 int link_id,
 #endif
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 4, 0)
+								 u8 key_index, enum nl80211_key_type key_type, const u8 *mac_addr,
+#else
 								 u8 key_index, bool pairwise, const u8 *mac_addr,
+#endif
 								 void *cookie,
 								 void (*callback)(void *cookie, struct key_params*))
 {
@@ -3411,8 +3426,15 @@ static int rwnx_cfg80211_del_key(struct wiphy *wiphy,
 #if (((LINUX_VERSION_CODE >= KERNEL_VERSION(5, 15, 41)) && defined(KERNEL_AOSP)) || (LINUX_VERSION_CODE >= KERNEL_VERSION(5, 20, 0)))
 								 int link_id,
 #endif
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 4, 0)
+								 u8 key_index, enum nl80211_key_type key_type, const u8 *mac_addr)
+#else
 								 u8 key_index, bool pairwise, const u8 *mac_addr)
+#endif
 {
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 4, 0)
+	bool pairwise = (key_type == NL80211_KEYTYPE_PAIRWISE);
+#endif
 #if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 18, 21)
 	struct net_device *netdev = wdev->netdev;
 #endif
@@ -3562,7 +3584,11 @@ static int rwnx_cfg80211_connect(struct wiphy *wiphy, struct net_device *dev,
 #if (((LINUX_VERSION_CODE >= KERNEL_VERSION(5, 15, 41)) && defined(KERNEL_AOSP)) || (LINUX_VERSION_CODE >= KERNEL_VERSION(5, 20, 0)))
 				0,
 #endif
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 4, 0)
+				sme->key_idx, NL80211_KEYTYPE_GROUP, NULL, &key_params);
+#else
 				sme->key_idx, false, NULL, &key_params);
+#endif
 	}
 #if LINUX_VERSION_CODE >= KERNEL_VERSION(4, 17, 0) || defined(CONFIG_WPA3_FOR_OLD_KERNEL)
 	else if ((sme->auth_type == NL80211_AUTHTYPE_SAE) &&
