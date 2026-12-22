@@ -530,19 +530,7 @@
 		bias-pull-up;
 	};
 
-	uart0_pins_active: uart0_pins@0 {
-		pins = "", "";
-		function = "uart0";
-		allwinner,pinmux = <>;
-		drive-strength = <10>;
-	};
 
-	uart0_pins_sleep: uart0_pins@1 {
-		pins = "", "";
-		function = "gpio_in";
-		allwinner,pinmux = <>;
-		drive-strength = <10>;
-	};
 
 	uart1_pins_active: uart1_pins@0 {
 		pins = "PG6", "PG7", "PG8", "PG9";
@@ -586,19 +574,7 @@
 		drive-strength = <10>;
 	};
 
-	uart5_pins_active: uart5_pins@0 {
-		pins = "", "";
-		function = "uart5";
-		allwinner,pinmux = <>;
-		drive-strength = <10>;
-	};
 
-	uart5_pins_sleep: uart5_pins@1 {
-		pins = "", "";
-		function = "io_disabled";
-		allwinner,pinmux = <>;
-		drive-strength = <10>;
-	};
 
 	uart6_pins_active: uart6_pins@0 {
 		pins = "PI6", "PI7";
@@ -1424,9 +1400,6 @@
 };
 
 &uart5 {
-	pinctrl-names = "default", "sleep";
-	pinctrl-0 = <&uart5_pins_active>;
-	pinctrl-1 = <&uart5_pins_sleep>;
 	status = "disabled";
 };
 
