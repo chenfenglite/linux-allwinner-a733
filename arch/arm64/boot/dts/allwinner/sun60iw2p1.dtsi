@@ -1397,7 +1397,7 @@
 		};
 
 		dma: dma-controller@4601000 {
-			compatible = "allwinner,dma-v106";
+			compatible = "allwinner,sun60i-a733-dma";
 			reg = <0x0 0x04601000 0x0 0x2000>;
 			interrupts = <GIC_SPI 111 IRQ_TYPE_LEVEL_HIGH>;
 			clocks = <&ccu CLK_DMA0>, <&ccu CLK_MBUS_DMA0>;
