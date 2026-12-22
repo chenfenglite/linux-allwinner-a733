@@ -926,7 +926,7 @@
 		pio: pinctrl@2000000 {
 			//#address-cells = <1>;
 			//#size-cells = <0>;
-			compatible = "allwinner,sun60iw2-pinctrl";
+			compatible = "allwinner,sun60i-a733-pinctrl";
 			reg = <0x0 0x02000000 0x0 0x600>;
 			interrupts = <GIC_SPI 69 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 71 IRQ_TYPE_LEVEL_HIGH>,
@@ -948,6 +948,7 @@
 			sdc0_pins_f: sdc0@5 {
 				pins = "PF2";
 				function = "sdc0";
+				allwinner,pinmux = <2>;
 				drive-strength = <30>;
 				bias-pull-up;
 				power-source = <3300>;
@@ -956,6 +957,7 @@
 			sdc0_pins_g: sdc0@6 {
 				pins = "PF2";
 				function = "sdc0";
+				allwinner,pinmux = <2>;
 				drive-strength = <30>;
 				bias-pull-up;
 				power-source = <1800>;
@@ -965,6 +967,7 @@
 				pins = "PF0", "PF1",
 						"PF3", "PF4", "PF5";
 				function = "sdc0";
+				allwinner,pinmux = <2>;
 				drive-strength = <10>;
 				bias-pull-up;
 				power-source = <3300>;
@@ -974,6 +977,7 @@
 				pins = "PF0", "PF1",
 						"PF3", "PF4", "PF5";
 				function = "sdc0";
+				allwinner,pinmux = <2>;
 				drive-strength = <10>;
 				bias-pull-up;
 				power-source = <1800>;
@@ -983,6 +987,7 @@
 				pins = "PF0", "PF1", "PF2",
 						"PF3", "PF4", "PF5";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 				power-source = <3300>;
 			};
 
@@ -990,6 +995,7 @@
 			sdc0_pins_d: sdc0@3 {
 				pins = "PF2", "PF4";
 				function = "uart0";
+				allwinner,pinmux = <3>;
 				drive-strength = <10>;
 				bias-pull-up;
 				power-source = <3300>;
@@ -999,6 +1005,7 @@
 				pins = "PF0", "PF1", "PF3",
 						"PF5";
 				function = "jtag";
+				allwinner,pinmux = <3>;
 				drive-strength = <10>;
 				bias-pull-up;
 				power-source = <3300>;
@@ -1008,6 +1015,7 @@
 				pins = "PG1", "PG2",
 						"PG3", "PG4", "PG5";
 				function = "sdc1";
+				allwinner,pinmux = <2>;
 				drive-strength = <10>;
 				bias-pull-up;
 			};
@@ -1016,11 +1024,13 @@
 				pins = "PG0", "PG1", "PG2",
 						"PG3", "PG4", "PG5";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			sdc1_pins_c: sdc1@2 {
 				pins = "PG0";
 				function = "sdc1";
+				allwinner,pinmux = <2>;
 				drive-strength = <20>;
 				bias-pull-up;
 			};
@@ -1030,6 +1040,7 @@
 						"PC8", "PC9", "PC10", "PC11",
 						"PC13", "PC14", "PC15", "PC16";
 				function = "sdc2";
+				allwinner,pinmux = <3>;
 				drive-strength = <20>;
 				bias-pull-up;
 			};
@@ -1039,11 +1050,13 @@
 						"PC8", "PC9", "PC10", "PC11",
 						"PC13", "PC14", "PC15", "PC16";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			sdc2_pins_c: sdc2@2 {
 				pins = "PC0";
 				function = "sdc2";
+				allwinner,pinmux = <3>;
 				drive-strength = <40>;
 				bias-pull-down;
 			};
@@ -1051,6 +1064,7 @@
 			sdc2_pins_d: sdc2@3 {
 				pins = "PC5", "PC1";
 				function = "sdc2";
+				allwinner,pinmux = <3>;
 				drive-strength = <40>;
 				bias-pull-up;
 			};
@@ -1060,6 +1074,7 @@
 						"PC8", "PC9", "PC10", "PC11",
 						"PC13", "PC14", "PC15", "PC16";
 				function = "sdc3";
+				allwinner,pinmux = <4>;
 				drive-strength = <20>;
 				bias-pull-up;
 			};
@@ -1069,11 +1084,13 @@
 						"PC8", "PC9", "PC10", "PC11",
 						"PC13", "PC14", "PC15", "PC16";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			sdc3_pins_c: sdc3@2 {
 				pins = "PC0";
 				function = "sdc3";
+				allwinner,pinmux = <4>;
 				drive-strength = <40>;
 				bias-pull-down;
 			};
@@ -1081,6 +1098,7 @@
 			sdc3_pins_d: sdc3@3 {
 				pins = "PC5", "PC1";
 				function = "sdc3";
+				allwinner,pinmux = <4>;
 				drive-strength = <40>;
 				bias-pull-up;
 			};
@@ -1088,34 +1106,40 @@
 			csi_mclk0_pins_a: csi_mclk0@0 {
 				pins = "PE0";
 				function = "mcsi0";
+				allwinner,pinmux = <2>;
 				drive-strength = <20>;
 			};
 
 			csi_mclk0_pins_b: csi_mclk0@1 {
 				pins = "PE0";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			csi_mclk1_pins_a: csi_mclk1@0 {
 				pins = "PE5";
 				function = "mcsi1";
+				allwinner,pinmux = <2>;
 				drive-strength = <20>;
 			};
 
 			csi_mclk1_pins_b: csi_mclk1@1 {
 				pins = "PE5";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			csi_mclk2_pins_a: csi_mclk2@0 {
 				pins = "PE9";
 				function = "mcsi2";
+				allwinner,pinmux = <2>;
 				drive-strength = <20>;
 			};
 
 			csi_mclk2_pins_b: csi_mclk2@1 {
 				pins = "PE9";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			ncsi0_8bit_pins_a: ncsi0_8bit@0 {
@@ -1123,6 +1147,7 @@
 				"PE3", "PE4", "PE6", "PE7",
 				"PE8", "PE9", "PE10";
 				function = "ncsi0";
+				allwinner,pinmux = <7>;
 				drive-strength = <20>;
 			};
 
@@ -1131,6 +1156,7 @@
 				"PE3", "PE4", "PE6", "PE7",
 				"PE8", "PE9", "PE10";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			ncsi1_8bit_pins_a: ncsi1_8bit@0 {
@@ -1138,6 +1164,7 @@
 				"PK19", "PK18", "PK17", "PK16",
 				"PK15", "PK14", "PK13", "PK12";
 				function = "ncsi1";
+				allwinner,pinmux = <7>;
 				drive-strength = <20>;
 			};
 
@@ -1146,6 +1173,7 @@
 				"PK19", "PK18", "PK17", "PK16",
 				"PK15", "PK14", "PK13", "PK12";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			ncsi1_16bit_pins_a: ncsi1_16bit@0 {
@@ -1155,6 +1183,7 @@
 				"PK11", "PK10", "PK9", "PK8",
 				"PK7", "PK6", "PK5", "PK4";
 				function = "ncsi1";
+				allwinner,pinmux = <7>;
 				drive-strength = <20>;
 			};
 
@@ -1165,12 +1194,14 @@
 				"PK11", "PK10", "PK9", "PK8",
 				"PK7", "PK6", "PK5", "PK4";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			mipia_pins_a: mipia@0 {
 				pins = "PK0", "PK1", "PK2", "PK3", "PK4",
 				"PK5", "PK6", "PK7", "PK8", "PK9";
 				function = "mcsia";
+				allwinner,pinmux = <2>;
 				drive-strength = <10>;
 
 			};
@@ -1179,12 +1210,14 @@
 				pins = "PK0", "PK1", "PK2", "PK3", "PK4",
 				"PK5", "PK6", "PK7", "PK8", "PK9";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			mipib_pins_a: mipib@0 {
 				pins = "PK10", "PK11", "PK12", "PK13", "PK14",
 				"PK15", "PK16", "PK17", "PK18", "PK19";
 				function = "mcsib";
+				allwinner,pinmux = <2>;
 				drive-strength = <10>;
 			};
 
@@ -1192,6 +1225,7 @@
 				pins = "PK10", "PK11", "PK12", "PK13", "PK14",
 				"PK15", "PK16", "PK17", "PK18", "PK19";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 
 			};
 
@@ -1199,6 +1233,7 @@
 				pins = "PK20", "PK21", "PK22",
 					"PK23", "PK24", "PK25";
 				function = "mcsic";
+				allwinner,pinmux = <2>;
 				drive-strength = <10>;
 
 			};
@@ -1207,11 +1242,13 @@
 				pins = "PK20", "PK21", "PK22",
 					"PK23", "PK24", "PK25";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			dsi0_4lane_pins_a: dsi0_4lane@0 {
 				pins = "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6", "PD7", "PD8", "PD9";
 				function = "dsi0";
+				allwinner,pinmux = <4>;
 				drive-strength = <30>;
 				bias-disable;
 			};
@@ -1219,12 +1256,14 @@
 			dsi0_4lane_pins_b: dsi0_4lane@1 {
 				pins = "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6", "PD7", "PD8", "PD9";
 				function = "io_disabled";
+				allwinner,pinmux = <15>;
 				bias-disable;
 			};
 
 			dsi1_4lane_pins_a: dsi1_4lane@0 {
 				pins = "PD10", "PD11", "PD12", "PD13", "PD14", "PD15", "PD16", "PD17", "PD18", "PD19";
 				function = "dsi1";
+				allwinner,pinmux = <4>;
 				drive-strength = <30>;
 				bias-disable;
 			};
@@ -1232,51 +1271,60 @@
 			dsi1_4lane_pins_b: dsi1_4lane@1 {
 				pins = "PD10", "PD11", "PD12", "PD13", "PD14", "PD15", "PD16", "PD17", "PD18", "PD19";
 				function = "io_disabled";
+				allwinner,pinmux = <15>;
 				bias-disable;
 			};
 
 			lvds0_pins_a: lvds0@0 {
 				pins = "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6", "PD7", "PD8", "PD9";
 				function = "lvds0";
+				allwinner,pinmux = <3>;
 				drive-strength = <30>;
 			};
 
 			lvds0_pins_b: lvds0@1 {
 				pins = "PD0", "PD1", "PD2", "PD3", "PD4", "PD5", "PD6", "PD7", "PD8", "PD9";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			lvds1_pins_a: lvds1@0 {
 				pins = "PD10", "PD11", "PD12", "PD13", "PD14", "PD15", "PD16", "PD17", "PD18", "PD19";
 				function = "lvds1";
+				allwinner,pinmux = <3>;
 				drive-strength = <30>;
 			};
 
 			lvds1_pins_b: lvds1@1 {
 				pins = "PD10", "PD11", "PD12", "PD13", "PD14", "PD15", "PD16", "PD17", "PD18", "PD19";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			lvds2_pins_a: lvds2@0 {
 				pins = "PJ0", "PJ1", "PJ2", "PJ3", "PJ4", "PJ5", "PJ6", "PJ7", "PJ8", "PJ9";
 				function = "lvds2";
+				allwinner,pinmux = <3>;
 				drive-strength = <30>;
 			};
 
 			lvds2_pins_b: lvds2@1 {
 				pins = "PJ0", "PJ1", "PJ2", "PJ3", "PJ4", "PJ5", "PJ6", "PJ7", "PJ8", "PJ9";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			lvds3_pins_a: lvds3@0 {
 				pins = "PJ10", "PJ11", "PJ12", "PJ13", "PJ14", "PJ15", "PJ16", "PJ17", "PJ18", "PJ19";
 				function = "lvds3";
+				allwinner,pinmux = <3>;
 				drive-strength = <30>;
 			};
 
 			lvds3_pins_b: lvds3@1 {
 				pins = "PJ10", "PJ11", "PJ12", "PJ13", "PJ14", "PJ15", "PJ16", "PJ17", "PJ18", "PJ19";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			rgb0_24pins_a: rgb0@0 {
@@ -1284,6 +1332,7 @@
 					"PD10", "PD11", "PG4", "PG5", "PD12", "PD13", "PD14", "PD15", "PD16", "PD17", "PD18", "PD19", \
 					"PD20", "PD21";
 				function = "lcd0";
+				allwinner,pinmux = <3 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 3 3 2 2 2 2 2 2 2 2 2 2>;
 				drive-strength = <10>;
 			};
 
@@ -1292,6 +1341,7 @@
 					"PD10", "PD11", "PG4", "PG5", "PD12", "PD13", "PD14", "PD15", "PD16", "PD17", "PD18", "PD19", \
 					"PD20", "PD21";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			rgb1_24pins_a: rgb1@0 {
@@ -1299,6 +1349,7 @@
 					"PJ13", "PJ14", "PJ15", "PJ16", "PJ17", "PJ18", "PJ19", "PJ20", "PJ21", "PJ22", "PJ23", "PJ24", \
 					"PJ25", "PJ26", "PJ27";
 				function = "lcd1";
+				allwinner,pinmux = <2>;
 				drive-strength = <10>;
 			};
 
@@ -1307,11 +1358,13 @@
 					"PJ13", "PJ14", "PJ15", "PJ16", "PJ17", "PJ18", "PJ19", "PJ20", "PJ21", "PJ22", "PJ23", "PJ24", \
 					"PJ25", "PJ26", "PJ27";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 
 			test_pins_a: test_pins@0 {
 				pins = "PB9", "PB10";
 				function = "test";
+				allwinner,pinmux = <10>;
 				drive-strength = <10>;
 				bias-pull-up;
 			};
@@ -1319,12 +1372,13 @@
 			test_pins_b: test_pins@1 {
 				pins = "PB9", "PB10";
 				function = "gpio_in";
+				allwinner,pinmux = <0>;
 			};
 		};
 
 		r_pio: pinctrl@7025000 {
 			#address-cells = <1>;
-			compatible = "allwinner,sun60iw2-r-pinctrl";
+			compatible = "allwinner,sun60i-a733-r-pinctrl";
 			reg = <0x0 0x07025000 0x0 0x410>;
 			interrupts = <GIC_SPI 198 IRQ_TYPE_LEVEL_HIGH>, /* GPIOL */
 				<GIC_SPI 200 IRQ_TYPE_LEVEL_HIGH>;

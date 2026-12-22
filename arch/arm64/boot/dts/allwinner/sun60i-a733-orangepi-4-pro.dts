@@ -525,6 +525,7 @@
 	husb311_int: husb311-int@0 {
 		pins = "PD0";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -532,222 +533,259 @@
 	uart0_pins_active: uart0_pins@0 {
 		pins = "", "";
 		function = "uart0";
+		allwinner,pinmux = <>;
 		drive-strength = <10>;
 	};
 
 	uart0_pins_sleep: uart0_pins@1 {
 		pins = "", "";
 		function = "gpio_in";
+		allwinner,pinmux = <>;
 		drive-strength = <10>;
 	};
 
 	uart1_pins_active: uart1_pins@0 {
 		pins = "PG6", "PG7", "PG8", "PG9";
 		function = "uart1";
+		allwinner,pinmux = <2>;
 		drive-strength = <10>;
 	};
 
 	uart1_pins_sleep: uart1_pins@1 {
 		pins = "PG6", "PG7", "PG8", "PG9";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		drive-strength = <10>;
 	};
 
 	uart2_pins_active: uart2_pins@0 {
 		pins = "PB0", "PB1", "PB2", "PB3";
 		function = "uart2";
+		allwinner,pinmux = <2>;
 		drive-strength = <10>;
 	};
 
 	uart2_pins_sleep: uart2_pins@1 {
 		pins = "PB0", "PB1", "PB2", "PB3";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		drive-strength = <10>;
 	};
 
 	uart3_pins_active: uart3_pins@0 {
-		pins = "PI1", "PI12";
+		pins = "PI11", "PI12";
 		function = "uart3";
+		allwinner,pinmux = <4>;
 		drive-strength = <10>;
 	};
 
 	uart3_pins_sleep: uart3_pins@1 {
 		pins = "PI11", "PI12";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		drive-strength = <10>;
 	};
 
 	uart5_pins_active: uart5_pins@0 {
 		pins = "", "";
 		function = "uart5";
+		allwinner,pinmux = <>;
 		drive-strength = <10>;
 	};
 
 	uart5_pins_sleep: uart5_pins@1 {
 		pins = "", "";
 		function = "io_disabled";
+		allwinner,pinmux = <>;
 		drive-strength = <10>;
 	};
 
 	uart6_pins_active: uart6_pins@0 {
 		pins = "PI6", "PI7";
 		function = "uart6";
+		allwinner,pinmux = <2>;
 		drive-strength = <10>;
 	};
 
 	uart6_pins_sleep: uart6_pins@1 {
 		pins = "PI6", "PI7";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		drive-strength = <10>;
 	};
 
 	pwm0_1_pins_active: pwm0_1@0 {
 		pins = "PK20";
 		function = "pwm0_1";
+		allwinner,pinmux = <5>;
 		drive-strength = <10>;
 	};
 
 	pwm0_1_pins_sleep: pwm0_1@1 {
 		pins = "PK20";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm0_0_pins_active: pwm0_0@0 {
 		pins = "PD0";
 		function = "pwm0_0";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 	};
 
 	pwm0_0_pins_sleep: pwm0_0@1 {
 		pins = "PD0";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm0_2_pins_active: pwm0_2@0 {
 		pins = "PD2";
 		function = "pwm0_2";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 	};
 
 	pwm0_2_pins_sleep: pwm0_2@1 {
 		pins = "PD2";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm0_3_pins_active: pwm0_3@0 {
 		pins = "PD3";
 		function = "pwm0_3";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 	};
 
 	pwm0_3_pins_sleep: pwm0_3@1 {
 		pins = "PD3";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm0_4_pins_active: pwm0_4@0 {
 		pins = "PD4";
 		function = "pwm0_4";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 	};
 
 	pwm0_4_pins_sleep: pwm0_4@1 {
 		pins = "PD4";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm0_5_pins_active: pwm0_5@0 {
 		pins = "PD5";
 		function = "pwm0_5";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 	};
 
 	pwm0_5_pins_sleep: pwm0_5@1 {
 		pins = "PD5";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm0_6_pins_active: pwm0_6@0 {
 		pins = "PD6";
 		function = "pwm0_6";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 	};
 
 	pwm0_6_pins_sleep: pwm0_6@1 {
 		pins = "PD6";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm0_7_pins_active: pwm0_7@0 {
 		pins = "PD7";
 		function = "pwm0_7";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 	};
 
 	pwm0_7_pins_sleep: pwm0_7@1 {
 		pins = "PD7";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm1_8_pins_active: pwm1@0 {
 		pins = "PJ26";
 		function = "pwm1_8";
+		allwinner,pinmux = <3>;
 		drive-strength = <10>;
 	};
 
 	pwm1_8_pins_sleep: pwm1@1 {
 		pins = "PJ26";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm1_3_pins_active: pwm1@0 {
 		pins = "PG2";
 		function = "pwm1_3";
+		allwinner,pinmux = <4>;
 		drive-strength = <10>;
 	};
 
 	pwm1_3_pins_sleep: pwm1@1 {
 		pins = "PG2";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm1_9_pins_active: pwm1@0 {
 		pins = "PK5";
 		function = "pwm1_9";
+		allwinner,pinmux = <5>;
 		drive-strength = <10>;
 	};
 
 	pwm1_9_pins_sleep: pwm1@1 {
 		pins = "PK5";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	pwm1_6_pins_active: pwm6@0 {
 		pins = "PI15";
 		function = "pwm1_6";
+		allwinner,pinmux = <5>;
 		drive-strength = <10>;
 	};
 
 	pwm1_6_pins_sleep: pwm6@1 {
 		pins = "PI15";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	twi0_pins_default: twi0@0 {
 		pins = "PB2", "PB3";
 		function = "twi0";
+		allwinner,pinmux = <8>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -755,11 +793,13 @@
 	twi0_pins_sleep: twi0@1 {
 		pins = "PB2", "PB3";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi1_pins_default: twi1@0 {
 		pins = "PB4", "PB5";
 		function = "twi1";
+		allwinner,pinmux = <8>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -767,11 +807,13 @@
 	twi1_pins_sleep: twi1@1 {
 		pins = "PB4", "PB5";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi2_pins_default: twi2@0 {
 		pins = "PE1", "PE2";
 		function = "twi2";
+		allwinner,pinmux = <2>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -779,11 +821,13 @@
 	twi2_pins_sleep: twi2@1 {
 		pins = "PE1", "PE2";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi3_pins_default: twi3@0 {
 		pins = "PE3", "PE4";
 		function = "twi3";
+		allwinner,pinmux = <2>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -791,11 +835,13 @@
 	twi3_pins_sleep: twi3@1 {
 		pins = "PE3", "PE4";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi5_pins_default: twi5@0 {
 		pins = "PJ26", "PJ27";
 		function = "twi5";
+		allwinner,pinmux = <7>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -803,11 +849,13 @@
 	twi5_pins_sleep: twi5@1 {
 		pins = "PJ26", "PJ27";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi7_pins_default: twi7@0 {
 		pins = "PJ22", "PJ23";
 		function = "twi7";
+		allwinner,pinmux = <6>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -815,11 +863,13 @@
 	twi7_pins_sleep: twi7@1 {
 		pins = "PJ22", "PJ23";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi8_pins_default: twi8@0 {
 		pins = "PB9", "PB10";
 		function = "twi8";
+		allwinner,pinmux = <8>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -827,11 +877,13 @@
 	twi8_pins_sleep: twi8@1 {
 		pins = "PB9", "PB10";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi9_pins_default: twi9@0 {
 		pins = "PE14", "PE15";
 		function = "twi9";
+		allwinner,pinmux = <8>;
 		drive-strength = <40>;
 		bias-pull-up;
 	};
@@ -839,11 +891,13 @@
 	twi9_pins_sleep: twi9@1 {
 		pins = "PE14", "PE15";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	twi11_pins_default: twi11@0 {
 		pins = "PI4", "PI5";
 		function = "twi11";
+		allwinner,pinmux = <6>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -851,12 +905,14 @@
 	twi11_pins_sleep: twi11@1 {
 		pins = "PI4", "PI5";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	/* i2s0 pins */
 	i2s0_pins_a: i2s0@0 {
 		pins = "PB4";
 		function = "i2s0_mclk";
+		allwinner,pinmux = <3>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -864,6 +920,7 @@
 	i2s0_pins_b: i2s0@1 {
 		pins = "PB5";
 		function = "i2s0_bclk";
+		allwinner,pinmux = <3>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -871,6 +928,7 @@
 	i2s0_pins_c: i2s0@2 {
 		pins = "PB6";
 		function = "i2s0_lrck";
+		allwinner,pinmux = <3>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -878,6 +936,7 @@
 	i2s0_pins_e: i2s0@4 {
 		pins = "PB7";
 		function = "i2s0_dout0";
+		allwinner,pinmux = <3>;
 		allwinner,drive = <1>;
 		bias-pull-down;
 	};
@@ -885,6 +944,7 @@
 	i2s0_pins_d: i2s0@3 {
 		pins = "PB8";
 		function = "i2s0_din0";
+		allwinner,pinmux = <3>;
 		allwinner,drive = <1>;
 		bias-pull-down;
 	};
@@ -892,6 +952,7 @@
 	i2s0_pins_f: i2s0@5 {
 		pins = "PB4", "PB5", "PB6", "PB7", "PB8";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -900,6 +961,7 @@
 	i2s1_pins_a: i2s1@0 {
 		pins = "PG10";
 		function = "i2s1_mclk";
+		allwinner,pinmux = <2>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -907,6 +969,7 @@
 	i2s1_pins_b: i2s1@1 {
 		pins = "PG11";
 		function = "i2s1_bclk";
+		allwinner,pinmux = <2>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -914,6 +977,7 @@
 	i2s1_pins_c: i2s1@2 {
 		pins = "PG12";
 		function = "i2s1_lrck";
+		allwinner,pinmux = <2>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -921,6 +985,7 @@
 	i2s1_pins_d: i2s1@3 {
 		pins = "PG13";
 		function = "i2s1_dout0";
+		allwinner,pinmux = <2>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -928,6 +993,7 @@
 	i2s1_pins_e: i2s1@4 {
 		pins = "PG14";
 		function = "i2s1_din0";
+		allwinner,pinmux = <2>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -935,6 +1001,7 @@
 	i2s1_pins_f: i2s1@5 {
 		pins = "PG10", "PG11", "PG12", "PG13", "PG14";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -943,6 +1010,7 @@
 	i2s2_pins_b: i2s2@1 {
 		pins = "PH3";
 		function = "i2s2_bclk";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -950,6 +1018,7 @@
 	i2s2_pins_c: i2s2@2 {
 		pins = "PH4";
 		function = "i2s2_lrck";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -957,6 +1026,7 @@
 	i2s2_pins_d: i2s2@3 {
 		pins = "PH6";
 		function = "i2s2_din0";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -964,6 +1034,7 @@
 	i2s2_pins_e: i2s2@4 {
 		pins = "PH5";
 		function = "i2s2_dout0";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -971,6 +1042,7 @@
 	i2s2_pins_f: i2s2@5 {
 		pins = "PH3", "PH4", "PH5", "PH6";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -979,6 +1051,7 @@
 	i2s3_pins_a: i2s3@0 {
 		pins = "PE7";
 		function = "i2s3_bclk";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -986,6 +1059,7 @@
 	i2s3_pins_b: i2s3@1 {
 		pins = "PE8";
 		function = "i2s3_lrck";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -993,6 +1067,7 @@
 	i2s3_pins_c: i2s3@2 {
 		pins = "PE9";
 		function = "i2s3_mclk";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -1000,6 +1075,7 @@
 	i2s3_pins_d: i2s1@3 {
 		pins = "PE10";
 		function = "i2s3_din3";
+		allwinner,pinmux = <4>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -1007,6 +1083,7 @@
 	i2s3_pins_e: i2s3@4 {
 		pins = "PE11";
 		function = "i2s3_dout2";
+		allwinner,pinmux = <5>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -1014,6 +1091,7 @@
 	i2s3_pins_f: i2s3@5 {
 		pins = "PE7", "PE8", "PE9", "PE10", "PE11";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -1022,6 +1100,7 @@
 	i2s4_pins_a: i2s4@0 {
 		pins = "PK1";
 		function = "i2s4_mclk";
+		allwinner,pinmux = <4>;
 		drive-strength = <20>;
 		bias-disable;
 	};
@@ -1029,6 +1108,7 @@
 	i2s4_pins_b: i2s4@1 {
 		pins = "PK0";
 		function = "i2s4_bclk";
+		allwinner,pinmux = <4>;
 		drive-strength = <20>;
 		bias-disable;
 	};
@@ -1036,6 +1116,7 @@
 	i2s4_pins_c: i2s4@2 {
 		pins = "PK2";
 		function = "i2s4_lrck";
+		allwinner,pinmux = <4>;
 		drive-strength = <20>;
 		bias-disable;
 	};
@@ -1043,6 +1124,7 @@
 	i2s4_pins_d: i2s4@3 {
 		pins = "PK4";
 		function = "i2s4_dout0";
+		allwinner,pinmux = <4>;
 		drive-strength = <20>;
 		bias-disable;
 	};
@@ -1050,6 +1132,7 @@
 	i2s4_pins_e: i2s4@4 {
 		pins = "PK3";
 		function = "i2s4_din0";
+		allwinner,pinmux = <4>;
 		drive-strength = <20>;
 		bias-disable;
 	};
@@ -1057,6 +1140,7 @@
 	i2s4_pins_f: i2s4@5 {
 		pins = "PK0", "PK1", "PK2", "PK3", "PK4";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		drive-strength = <20>;
 		bias-disable;
 	};
@@ -1064,6 +1148,7 @@
 	owa_pins_a: owa@0 {
 		pins = "PI10";
 		function = "owa0";
+		allwinner,pinmux = <2>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -1071,6 +1156,7 @@
 	owa_pins_b: owa@1 {
 		pins = "PI10";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		allwinner,drive = <1>;
 		bias-disable;
 	};
@@ -1079,6 +1165,7 @@
 		pins = "PH0", "PH1", "PH2", "PH3", "PH4", "PH5", "PH6", "PH7",
 			"PH8", "PH9", "PH10", "PH11", "PH12","PH13", "PH14", "PH15";
 		function = "rgmii0";
+		allwinner,pinmux = <5>;
 		allwinner,drive = <1>;
 		bias-pull-up;
 	};
@@ -1087,11 +1174,13 @@
 		pins = "PH0", "PH1", "PH2", "PH3", "PH4", "PH5", "PH6", "PH7",
 			"PH8", "PH9", "PH10", "PH11", "PH12","PH13", "PH14", "PH15";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 	};
 
 	spi0_pins_default: spi0@0 {
 		pins = "PC12", "PC2", "PC4"; /* clk, mosi, miso */
 		function = "spi0";
+		allwinner,pinmux = <5>;
 		allwinner,drive = <1>;
 		//drive-strength = <20>;
 	};
@@ -1099,6 +1188,7 @@
 	spi0_pins_cs: spi0@1 {
 		pins = "PC3"; /* cs */
 		function = "spi0";
+		allwinner,pinmux = <5>;
 		allwinner,drive = <1>;
 		//drive-strength = <20>;
 		bias-pull-up;
@@ -1107,27 +1197,32 @@
 	spi0_pins_sleep: spi0@2 {
 		pins = "PC12", "PC2", "PC4", "PC3";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 	};
 
 	spi3_pin_default: spi3_pin_default{
 		pins = "PE1","PE2","PE3","PE4","PE12";
 		function = "spi3";
+		allwinner,pinmux = <5 5 5 5 3>;
 	};
 
 	spi3_pin_sleep: spi3_pin_sleep{
 		pins = "PE1","PE2","PE3","PE4","PE12";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	ledc_pins_a: ledc@0 {
 		pins = "PE4";
 		function = "ledc";
+		allwinner,pinmux = <3>;
 		drive-strength = <10>;
 	};
 
 	ledc_pins_b: ledc@1 {
 		pins = "PE4";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 };
 
@@ -1164,6 +1259,7 @@
 	s_twi0_pins_default: s_twi0@0 {
 		pins = "PL0", "PL1";
 		function = "s_twi0";
+		allwinner,pinmux = <2>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -1171,11 +1267,13 @@
 	s_twi0_pins_sleep: s_twi0@1 {
 		pins = "PL0", "PL1";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	s_twi1_pins_default: s_twi1@0 {
 		pins = "PL12", "PL13";
 		function = "s_twi1";
+		allwinner,pinmux = <3>;
 		drive-strength = <30>;
 		//bias-pull-up;
 	};
@@ -1183,11 +1281,13 @@
 	s_twi1_pins_sleep: s_twi1@1 {
 		pins = "PL12", "PL13";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	s_twi2_pins_default: s_twi2@0 {
 		pins = "PL10", "PL11";
 		function = "s_twi2";
+		allwinner,pinmux = <3>;
 		drive-strength = <10>;
 		bias-pull-up;
 	};
@@ -1195,63 +1295,74 @@
 	s_twi2_pins_sleep: s_twi2@1 {
 		pins = "PL10", "PL11";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	s_irrx_pins_default: s_irrx@0 {
 		pins = "PL4";
 		function = "s_ir_rx";
+		allwinner,pinmux = <5>;
 	};
 
 	s_irrx_pins_sleep: s_irrx@1 {
 		pins = "PL4";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 	};
 
 	s_pwm0_2_pins_active:s_pwm0_2@0 {
 		pins = "PL4";
 		function = "s_pwm0_2";
+		allwinner,pinmux = <6>;
 		drive-strength = <10>;
 	};
 
 	s_pwm0_2_pins_sleep:s_pwm0_2@1 {
 		pins = "PL4";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	s_pwm0_7_pins_active:s_pwm0@0 {
 		pins = "PL9";
 		function = "s_pwm0_7";
+		allwinner,pinmux = <6>;
 		drive-strength = <10>;
 	};
 
 	s_pwm0_7_pins_sleep:s_pwm0@1 {
 		pins = "PL9";
 		function = "gpio_in";
+		allwinner,pinmux = <0>;
 		bias-pull-down;
 	};
 
 	uart7_pins_active: uart7_pins@0 {
 		pins = "PL6", "PL7";
 		function = "s_uart0";
+		allwinner,pinmux = <3>;
 		drive-strength = <10>;
 	};
 
 	uart7_pins_sleep: uart7_pins@1 {
 		pins = "PL6","PL7";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		drive-strength = <10>;
 	};
 
 	uart8_pins_active: uart8_pins@0 {
 		pins = "PL8", "PL9";
 		function = "s_uart1";
+		allwinner,pinmux = <3>;
 		drive-strength = <10>;
 	};
 
 	uart8_pins_sleep: uart8_pins@1 {
 		pins = "PL8","PL9";
 		function = "io_disabled";
+		allwinner,pinmux = <15>;
 		drive-strength = <10>;
 	};
 
