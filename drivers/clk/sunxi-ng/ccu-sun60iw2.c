@@ -1049,7 +1049,7 @@ static SUNXI_CCU_MP_WITH_MUX_GATE_NO_INDEX(smhc0_clk, "smhc0",
 		0, 5,	/* M */
 		8, 5,	/* N */
 		24, 3,	/* mux */
-		BIT(31), CLK_SET_RATE_NO_REPARENT);
+		BIT(31), 0);
 
 static SUNXI_CCU_GATE(smhc0_gate_clk, "smhc0-gate",
 		"dcxo",
@@ -1061,7 +1061,7 @@ static SUNXI_CCU_MP_WITH_MUX_GATE_NO_INDEX(smhc1_clk, "smhc1",
 		0, 5,	/* M */
 		8, 5,	/* N */
 		24, 3,	/* mux */
-		BIT(31), CLK_SET_RATE_NO_REPARENT);
+		BIT(31), 0);
 
 static SUNXI_CCU_GATE(smhc1_gate_clk, "smhc1-gate",
 		"dcxo",
@@ -1085,7 +1085,7 @@ static SUNXI_CCU_MP_WITH_MUX_GATE_NO_INDEX(smhc3_clk, "smhc3",
 		0, 5,	/* M */
 		8, 5,	/* N */
 		24, 3,	/* mux */
-		BIT(31), CLK_SET_RATE_NO_REPARENT);
+		BIT(31), 0);
 
 static SUNXI_CCU_GATE(smhc3_bus_clk, "smhc3-bus",
 		"dcxo",
