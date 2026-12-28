@@ -3986,6 +3986,10 @@
 &sdc1 {
 	non-removable;
 	mmc-pwrseq = <&wlan_pwrseq>;
+	/delete-property/ sd-uhs-sdr50;
+	/delete-property/ sd-uhs-ddr50;
+	/delete-property/ sd-uhs-sdr104;
+	max-frequency = <50000000>;
 	vmmc-supply = <&reg_sdc0_vcc>;
 	vqmmc-supply = <&reg_cldo1>;
 };
